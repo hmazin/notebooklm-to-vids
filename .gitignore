@@ -1,0 +1,28 @@
+# Output
+output/
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Google credentials (never commit)
+client_secret*.json
+credentials*.json
+
+# Keep token out of repo
+.nlm2gvds_token.json
+
+# Env / IDE
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Large media (optional; sample may be committed)
+# *.mp4

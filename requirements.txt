@@ -1,0 +1,6 @@
+scenedetect[opencv]>=0.6.0
+openai-whisper>=20231117
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+PyYAML>=6.0
